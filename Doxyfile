@@ -1,0 +1,25 @@
+# Doxyfile for Movie Ticket Booking Service
+
+PROJECT_NAME           = "Movie Ticket Booking Service"
+PROJECT_NUMBER         = 1.0.0
+PROJECT_BRIEF          = "A thread-safe C++ backend for booking movie tickets"
+
+OUTPUT_DIRECTORY       = docs
+INPUT                  = include src
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h *.cpp
+
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = NO
+
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+HTML_OUTPUT            = html
+
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+
+HAVE_DOT               = NO
+QUIET                  = YES
+WARNINGS               = YES
